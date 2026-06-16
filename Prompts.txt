@@ -1,0 +1,5 @@
+We have a new ReelMetics email and attachements in our game performance data stage, can you look at the original email metadata and see if you can find mappings?
+
+We have a new Maryland Live email and attachements in our game performance data stage, can you look at the original email meta data and see if you can find mappings?
+
+13k rows
